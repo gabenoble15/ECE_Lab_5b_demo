@@ -1,0 +1,417 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Change Me/Desktop/316_lab_1
+Eadd3
+Z0 w1770830965
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 380
+Z4 dC:/Users/Change Me/Desktop/ECE-316-lab5B
+Z5 8C:/Users/Change Me/Desktop/lab_3b/add_3.vhd
+Z6 FC:/Users/Change Me/Desktop/lab_3b/add_3.vhd
+l0
+L6 1
+VakP8;@n=kA`VKGC3l614Q1
+!s100 ;m3RQ8[MdKfIehNBb@a:`3
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1774532010
+!i10b 1
+Z9 !s108 1774532010.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/lab_3b/add_3.vhd|
+Z11 !s107 C:/Users/Change Me/Desktop/lab_3b/add_3.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+R3
+DEx4 work 4 add3 0 22 akP8;@n=kA`VKGC3l614Q1
+!i122 380
+l14
+L13 14
+V^F2;[fQVUZ6VVbSQSWkc83
+!s100 ZidB01]fUJC>M^o90Ob`E1
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ealarm
+Z14 w1773756965
+R1
+R2
+R3
+!i122 379
+R4
+Z15 8C:/Users/Change Me/Desktop/ECE-316-lab5B/alarm.vhd
+Z16 FC:/Users/Change Me/Desktop/ECE-316-lab5B/alarm.vhd
+l0
+L5 1
+V^Cf>Z9RgkhKSFGl@<MlUB1
+!s100 Co7DN7IU::<im_Eg3lb]A3
+R7
+32
+R8
+!i10b 1
+Z17 !s108 1774532009.000000
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/ECE-316-lab5B/alarm.vhd|
+Z19 !s107 C:/Users/Change Me/Desktop/ECE-316-lab5B/alarm.vhd|
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 5 alarm 0 22 ^Cf>Z9RgkhKSFGl@<MlUB1
+!i122 379
+l22
+L19 25
+VdC;M52@a2Q37kNBUdGP;S0
+!s100 ;7f2FX:fbl=nll1kk0Adl1
+R7
+32
+R8
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R12
+R13
+Ebcdconverter
+Z20 w1770920203
+R1
+R2
+R3
+!i122 381
+R4
+Z21 8C:/Users/Change Me/Desktop/lab_3b/BCD.vhd
+Z22 FC:/Users/Change Me/Desktop/lab_3b/BCD.vhd
+l0
+L6 1
+V`fJ3k9`O[YQc^0GUd;V`K2
+!s100 WQIW4OB@fhRDLW@=c9Vi^1
+R7
+32
+Z23 !s110 1774532011
+!i10b 1
+R9
+Z24 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/lab_3b/BCD.vhd|
+Z25 !s107 C:/Users/Change Me/Desktop/lab_3b/BCD.vhd|
+!i113 1
+R12
+R13
+Astruct
+R1
+R2
+R3
+DEx4 work 12 bcdconverter 0 22 `fJ3k9`O[YQc^0GUd;V`K2
+!i122 381
+l27
+L15 35
+V1aSI1N<O>=8<0fEeg[V0K1
+!s100 Ec0`HKXb^6ID]chDYA6412
+R7
+32
+R23
+!i10b 1
+R9
+R24
+R25
+!i113 1
+R12
+R13
+Eclock24
+Z26 w1774287073
+R1
+R2
+R3
+!i122 377
+R4
+Z27 8C:/Users/Change Me/Desktop/ECE-316-lab5B/clock24.vhd
+Z28 FC:/Users/Change Me/Desktop/ECE-316-lab5B/clock24.vhd
+l0
+L6 1
+V4Hfg_c<zXX:LJjgNhI`QD3
+!s100 48PgjDN2J[J1<nbl]cY2K3
+R7
+32
+Z29 !s110 1774532009
+!i10b 1
+R17
+Z30 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/ECE-316-lab5B/clock24.vhd|
+Z31 !s107 C:/Users/Change Me/Desktop/ECE-316-lab5B/clock24.vhd|
+!i113 1
+R12
+R13
+Astructural
+R1
+R2
+R3
+DEx4 work 7 clock24 0 22 4Hfg_c<zXX:LJjgNhI`QD3
+!i122 377
+l93
+L29 105
+V@f_Nj^^1Fag=l^@[5b1d71
+!s100 ?zG?Y>^RZXb7::6iG?k=o3
+R7
+32
+R29
+!i10b 1
+R17
+R30
+R31
+!i113 1
+R12
+R13
+Eclock24_test
+Z32 w1774532006
+R1
+R2
+R3
+!i122 383
+R4
+Z33 8C:\Users\Change Me\Desktop\ECE-316-lab5B\top_level_test.vhd
+Z34 FC:\Users\Change Me\Desktop\ECE-316-lab5B\top_level_test.vhd
+l0
+L5 1
+V6<<WQDANi[RkKMdK3:6101
+!s100 BIo<b[QDb[l8QhQ_7]oQG3
+R7
+32
+R23
+!i10b 1
+Z35 !s108 1774532011.000000
+Z36 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\Change Me\Desktop\ECE-316-lab5B\top_level_test.vhd|
+Z37 !s107 C:\Users\Change Me\Desktop\ECE-316-lab5B\top_level_test.vhd|
+!i113 1
+R12
+R13
+Astructural
+R1
+R2
+R3
+Z38 DEx4 work 12 clock24_test 0 22 6<<WQDANi[RkKMdK3:6101
+!i122 383
+l106
+Z39 L27 217
+VaHmA[9KaVQen;62lG[o]b1
+!s100 24cmKOjIaHVO:L^BF8;hE3
+R7
+32
+R23
+!i10b 1
+R35
+R36
+R37
+!i113 1
+R12
+R13
+Eclock_divider
+Z40 w1773414882
+R1
+R2
+R3
+!i122 376
+R4
+Z41 8C:\Users\Change Me\Desktop\ECE-316-lab5B\clk_div.vhd
+Z42 FC:\Users\Change Me\Desktop\ECE-316-lab5B\clk_div.vhd
+l0
+L5 1
+VS@5N[>IIhjfBi=EFkmR0A3
+!s100 K^A6XZi9m`T^L2E=kcGC=0
+R7
+32
+R29
+!i10b 1
+Z43 !s108 1774532008.000000
+Z44 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\Change Me\Desktop\ECE-316-lab5B\clk_div.vhd|
+Z45 !s107 C:\Users\Change Me\Desktop\ECE-316-lab5B\clk_div.vhd|
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 13 clock_divider 0 22 S@5N[>IIhjfBi=EFkmR0A3
+!i122 376
+l16
+L13 20
+VoMORh1nG:SAeGJzhSk3?D2
+!s100 iDAgSD_d08JciM4W6c<cm0
+R7
+32
+R29
+!i10b 1
+R43
+R44
+R45
+!i113 1
+R12
+R13
+Edisplay_circuit
+Z46 w1770921447
+R2
+R3
+!i122 382
+R4
+Z47 8C:/Users/Change Me/Desktop/lab_3b/display.vhd
+Z48 FC:/Users/Change Me/Desktop/lab_3b/display.vhd
+l0
+L4 1
+VYYcl;;WJfV@34ICCa^`1E2
+!s100 fQZfONNXjbZfPGBXfdo0d1
+R7
+32
+R23
+!i10b 1
+R35
+Z49 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/lab_3b/display.vhd|
+Z50 !s107 C:/Users/Change Me/Desktop/lab_3b/display.vhd|
+!i113 1
+R12
+R13
+Abehavioral
+R2
+R3
+DEx4 work 15 display_circuit 0 22 YYcl;;WJfV@34ICCa^`1E2
+!i122 382
+l11
+L10 19
+Vm@Q][CRcT?Rc6M3zQL[=@3
+!s100 GjB]JZm90MT=WoK0j:E:R0
+R7
+32
+R23
+!i10b 1
+R35
+R49
+R50
+!i113 1
+R12
+R13
+Eff
+Z51 w1773154633
+R2
+R3
+!i122 5
+R4
+Z52 8C:/Users/Change Me/Desktop/ECE-316-lab5B/clk_div.vhd
+Z53 FC:/Users/Change Me/Desktop/ECE-316-lab5B/clk_div.vhd
+l0
+L4 1
+VXoGV:c>MXk?^gWbH7XR<n1
+!s100 l;SgNS@[9dde10BQd^^Kn1
+R7
+32
+Z54 !s110 1773410053
+!i10b 1
+Z55 !s108 1773410053.000000
+Z56 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/ECE-316-lab5B/clk_div.vhd|
+Z57 !s107 C:/Users/Change Me/Desktop/ECE-316-lab5B/clk_div.vhd|
+!i113 1
+R12
+R13
+Aa_ff
+R2
+R3
+DEx4 work 2 ff 0 22 XoGV:c>MXk?^gWbH7XR<n1
+!i122 5
+l13
+L11 13
+V=<T@LPWP?GkZ9U>h>dBJb1
+!s100 8QA5]SIda>Tjdo0Z_bdoH2
+R7
+32
+R54
+!i10b 1
+R55
+R56
+R57
+!i113 1
+R12
+R13
+Etime_count
+w1773752862
+R1
+R2
+R3
+!i122 163
+R4
+Z58 8C:/Users/Change Me/Desktop/ECE-316-lab5B/time_count.vhd
+Z59 FC:/Users/Change Me/Desktop/ECE-316-lab5B/time_count.vhd
+l0
+L4 1
+V;7c=@no_CaYLeko11BYA_3
+!s100 [MbQP`J7ScYkIke=;54dN1
+R7
+32
+!s110 1773752888
+!i10b 1
+!s108 1773752888.000000
+Z60 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Change Me/Desktop/ECE-316-lab5B/time_count.vhd|
+Z61 !s107 C:/Users/Change Me/Desktop/ECE-316-lab5B/time_count.vhd|
+!i113 1
+R12
+R13
+Etime_counter
+Z62 w1773753820
+R1
+R2
+R3
+!i122 378
+R4
+R58
+R59
+l0
+L4 1
+V=jbBZUPz@d;5fiUU1TH783
+!s100 VXhi^DBCe1<>D:hU_K?VA2
+R7
+32
+R29
+!i10b 1
+R17
+R60
+R61
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 12 time_counter 0 22 =jbBZUPz@d;5fiUU1TH783
+!i122 378
+l23
+L18 44
+VV>KA0HkCGmKho=CM>acB81
+!s100 8TmbKfd_zeKZCUL1BeFR20
+R7
+32
+R29
+!i10b 1
+R17
+R60
+R61
+!i113 1
+R12
+R13
